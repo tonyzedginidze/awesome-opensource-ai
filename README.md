@@ -465,6 +465,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Kodema](https://github.com/optimiware/kodema) - API-first, multi-tenant software factory in Go that orchestrates container pipelines, coding agents (native or external harnesses like Claude Code and OpenCode), and role-inbox human approval gates over REST and MCP, with an upstream model gateway, envelope-encrypted secrets, and gitolite-style Git access rules. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/optimiware/kodema?style=social)
 
 - [AppuBot](https://github.com/sarthakguptadev/AppuBot) - Desktop team of AI bots, each with its own job, memory, and skills, that hand tasks to each other in team rooms and work in local apps and files, running Claude Code, Codex, Cursor, Grok, GitHub Copilot, or OpenCode over the Agent Client Protocol. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/sarthakguptadev/AppuBot?style=social)
+- [Aixle Flow](https://github.com/AixleHQ/flow) - Self-hosted Kanban board where moving a card into a column starts a durable Temporal workflow of coding-agent steps (Claude Code, Codex, Cursor CLI, Gemini CLI and others), each in its own container, with approval and CI gates and per-session token and cost tracking. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/AixleHQ/flow?style=social)
 
 #### Agent Protocols & Standards
 
