@@ -466,6 +466,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 - [AppuBot](https://github.com/sarthakguptadev/AppuBot) - Desktop team of AI bots, each with its own job, memory, and skills, that hand tasks to each other in team rooms and work in local apps and files, running Claude Code, Codex, Cursor, Grok, GitHub Copilot, or OpenCode over the Agent Client Protocol. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/sarthakguptadev/AppuBot?style=social)
 - [Aixle Flow](https://github.com/AixleHQ/flow) - Self-hosted Kanban board where moving a card into a column starts a durable Temporal workflow of coding-agent steps (Claude Code, Codex, Cursor CLI, Gemini CLI and others), each in its own container, with approval and CI gates and per-session token and cost tracking. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/AixleHQ/flow?style=social)
+- [intentic](https://github.com/intentic/intentic) - Workspace for running Claude Code, Codex, Grok, Kimi Code, Antigravity and ACP agents in parallel, each in its own Docker sandbox and git worktree on your machine or a VPS, with plan approval, per-hunk diff review, per-agent MCP servers, and automations started by a schedule, webhook or event. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/intentic/intentic?style=social)
 
 #### Agent Protocols & Standards
 
