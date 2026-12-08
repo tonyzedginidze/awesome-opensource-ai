@@ -851,6 +851,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [OpenSplat](https://github.com/pierotofy/OpenSplat) - Production-grade, portable implementation of 3D Gaussian Splatting with CPU/GPU support for Windows, Mac, and Linux. Creates 3D scenes from camera poses and sparse points. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/pierotofy/OpenSplat?style=social)
 - [TRELLIS.2](https://github.com/microsoft/TRELLIS.2) - 3D generative model for high-fidelity image-to-3D generation utilizing compact structured latents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/microsoft/TRELLIS.2?style=social)
 - [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) - Blender add-on and MCP server that let LLM agents create and manipulate 3D scenes through structured tools. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ahujasid/mcp-for-blender?style=social)
+- [Renzora Engine](https://github.com/renzora/engine) - 2D and 3D game engine and visual editor built on Bevy in Rust, with an MCP server plugin that lets LLM agents build scenes, edit entities, run play mode and profile frames in the live editor through structured tools. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/renzora/engine?style=social)
 
 ---
 
