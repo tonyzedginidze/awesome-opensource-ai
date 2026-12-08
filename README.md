@@ -845,6 +845,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### 3D & Creative Tools
 
+- [Renzora Engine](https://github.com/renzora/engine) - 2D and 3D game engine and visual editor in Rust, built with AI coding agents, with an MCP server plugin that lets LLM agents build scenes, edit entities, run play mode and profile frames in the live editor. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/renzora/engine?style=social)
 - [Modly](https://github.com/lightningpixel/modly) - Desktop application for image-to-3D mesh generation using local GPU-accelerated AI models. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/lightningpixel/modly?style=social)
 - [gsplat (3D Gaussian Splatting tools)](https://github.com/nerfstudio-project/gsplat) - High-performance 3D Gaussian Splatting library. ![GitHub stars](https://img.shields.io/github/stars/nerfstudio-project/gsplat?style=social)
 - [LichtFeld-Studio](https://github.com/MrNeRF/LichtFeld-Studio) - Native application for training, editing, and exporting 3D Gaussian Splatting scenes with MCMC optimization and timelapse generation. GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/MrNeRF/LichtFeld-Studio?style=social)
@@ -1615,7 +1616,6 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Hugging Face Transformers Notebooks](https://github.com/huggingface/notebooks) - Run Transformers, Datasets, and more in Colab. ![GitHub stars](https://img.shields.io/github/stars/huggingface/notebooks?style=social)
 - [TensorFlow Tutorials](https://github.com/tensorflow/docs) - Official guides for beginners to advanced users. ![GitHub stars](https://img.shields.io/github/stars/tensorflow/docs?style=social)
 - [AI Engineer Portfolio Projects](https://github.com/landedjobs/ai-engineer-portfolio-projects) - 85 buildable AI engineering project briefs grouped by theme (RAG, agents, evals, fine-tuning, multimodal), each with difficulty, skills shown, and reference resources. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/landedjobs/ai-engineer-portfolio-projects?style=social)
-- [Renzora Engine](https://github.com/renzora/engine) - 2D and 3D game engine and visual editor in Rust built with AI coding agents, with the agent instructions file that steers work across its 150-crate workspace kept in the repo. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/renzora/engine?style=social)
 
 #### Curated Resource Lists
 
