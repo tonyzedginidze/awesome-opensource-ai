@@ -1037,6 +1037,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [solvi](https://github.com/solvi-ai/solvi) - Python runtime where a model proposes typed decisions and hard checks, rules and calibrated thresholds decide, with escalation to a person, a tool-call guard for agents and replayable hash-chained traces. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/solvi-ai/solvi?style=social)
 - [Argus](https://github.com/karmendra8386/argus) - OpenAI-compatible Python gateway that enforces security policy on every LLM call — blocking secrets, redacting PII, and flagging prompt injection — with YAML policy profiles and an audit log of every decision. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/karmendra8386/argus?style=social)
 - [Tracekit](https://github.com/Cygnux-Labs/Tracekit) - Out-of-process signer for AI agents that decides each tool call before it runs (allow, deny, or hold it for a person to approve) and signs every call into a hash-chained record that anyone can verify offline. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Cygnux-Labs/Tracekit?style=social)
+- [Agent Network Access Probe](https://github.com/trustabl/agent-network-access-probe) - Runs agent tools in an OpenShell or Docker sandbox, records the network destinations they reach, and drafts a least-privilege network policy from that evidence. ![GitHub stars](https://img.shields.io/github/stars/trustabl/agent-network-access-probe?style=social)
 
 ---
 
