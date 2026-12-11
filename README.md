@@ -816,7 +816,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### Video Generation
 
-- [Hyperframes (HeyGen)](https://github.com/heygen-com/hyperframes) - Open-source long video generation platform for cinematic and social video creation with timeline control, diffusion-based motion modules, and multimodal conditioning. ![GitHub stars](https://img.shields.io/github/stars/heygen-com/hyperframes?style=social)
+- [Hyperframes (HeyGen)](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: create, edit and remake videos by writing HTML that renders to MP4, built for AI agents. ![GitHub stars](https://img.shields.io/github/stars/heygen-com/hyperframes?style=social)
 - [LTX-2 (Lightricks)](https://github.com/Lightricks/LTX-2) - Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model. ![GitHub stars](https://img.shields.io/github/stars/Lightricks/LTX-2?style=social)
 - [Helios (PKU-YuanGroup)](https://github.com/PKU-YuanGroup/Helios) - Efficient long-video generation framework with 24GB VRAM support for up to 10,000 frames (5+ minutes) and 1280×768 resolution. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/PKU-YuanGroup/Helios?style=social)
 - [Pixelle-Video (AIDC-AI)](https://github.com/AIDC-AI/Pixelle-Video) - Text-to-video foundation model optimized for long coherent scenes and controllable generation workflows. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/AIDC-AI/Pixelle-Video?style=social)
