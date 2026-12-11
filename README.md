@@ -790,6 +790,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 > Open-source models and applications for image, video, audio, and 3D generation and editing.
 
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 #### Image Generation & Editing
 
 - [ComfyUI](https://github.com/Comfy-Org/ComfyUI) - Node-based visual workflow editor for Stable Diffusion, FLUX, etc. ![GitHub stars](https://img.shields.io/github/stars/Comfy-Org/ComfyUI?style=social)
