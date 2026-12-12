@@ -1564,6 +1564,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Entroly](https://github.com/juyterman1000/entroly) - Local-first MCP server for explicit-budget context selection, content-addressed exact recovery, and auditable Context Receipts. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/juyterman1000/entroly?style=social)
 - [Vibe-Coding Prompt Template](https://github.com/KhazP/vibe-coding-prompt-template) - Staged prompt workflow and CLI that turns a product idea into a PRD, technical design, and `AGENTS.md` instruction files for AI coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/KhazP/vibe-coding-prompt-template?style=social)
 - [Webcmd](https://github.com/agentrhq/webcmd) - Self-learning browser infrastructure for AI agents that compiles a site's navigation into deterministic per-site CLI commands (Apache-2.0, TypeScript). ![GitHub stars](https://img.shields.io/github/stars/agentrhq/webcmd?style=social)
+- [veida-prompt-lint](https://github.com/Kirandai/veida-prompt-lint) - Zero-dependency Node.js CLI and SARIF 2.1.0 static linter for AI image generation prompts, invariant-preserving photo-edit instructions (built for [Veida AI Unlimited Free AI Image Generator](https://veida.ai/)), and MCP JSON-RPC 2.0 envelopes. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Kirandai/veida-prompt-lint?style=social)
 
 ---
 
