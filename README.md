@@ -1340,6 +1340,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Trina AX](https://github.com/trina-app/trina-ax) - Self-hosted team workspace that runs Claude Code and Codex on shared company files, team skills, and MCP tools, with every file the AI opens checked against the asking person's folder permissions. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/trina-app/trina-ax?style=social)
 - [Alook](https://github.com/alookai/alook) - Local-first group chat where people and local coding agents collaborate in shared rooms. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/alookai/alook?style=social)
 - [dashAI](https://github.com/DashAISoftware/dashAI) - Graphical platform for training, evaluating, comparing and explaining machine learning models on tabular, text, image and time series data, with local LLM chat, RAG over uploaded documents, image generation and plugins that add models and components. ![GitHub stars](https://img.shields.io/github/stars/DashAISoftware/dashAI?style=social)
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - Self-hostable workspace where AI agents run business operations on shared data tables, files, knowledge, and Temporal-backed workflows, with server-enforced permissions and human approval of actions. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/TulipFarm/tulipfarm?style=social)
 
 #### Desktop & Mobile AI Apps
 
