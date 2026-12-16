@@ -1559,6 +1559,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Ruly](https://github.com/patrickclery/ruly) - Ruby CLI that compiles task-scoped recipes of rules, skills, commands and subagents from one shared rules repository into Claude Code configuration files. ![GitHub stars](https://img.shields.io/github/stars/patrickclery/ruly?style=social)
 - [Muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents, with agent notifications on desktop and phone, voice replies, screenshot paste over SSH, multi-host support, ports, files, and Git. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/gal064/muxflow?style=social)
 - [CLI Printing Press](https://github.com/mvanhorn/cli-printing-press) - Generates agent-first Go CLIs, Claude Code/Codex skills, and MCP servers from API documentation, OpenAPI specs, or captured web traffic, with local SQLite sync and offline search. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mvanhorn/cli-printing-press?style=social)
+- [TestMu Embody](https://github.com/LambdaTest/embody) - Agent skills and setup CLI (`npx @testmuai/embody`) that connect Claude Code, Cursor, VS Code, Codex CLI and Gemini CLI to TestMu Embody, a hosted MCP service where agents lease real phones, Macs and Linux desktops; the service itself is closed source. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/LambdaTest/embody?style=social)
 
 #### SDKs & API Development Tools
 
