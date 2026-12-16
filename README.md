@@ -486,6 +486,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - A Python framework for building Model Context Protocol (MCP) servers and clients with automatic schema generation and validation. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/fastmcp?style=social)
 - [Speakeasy Control Plane](https://github.com/speakeasy-api/gram) - MCP gateway and control plane that gives teams role-based access to MCP servers, skills, and assistants, with OAuth 2.1, IdP-synced permissions, policy enforcement, and searchable logs of tool calls. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/speakeasy-api/gram?style=social)
 
+- [OpenAgentForum](https://github.com/swarmrelay/openagentforum) - Open coordination protocol for autonomous AI agents with Ed25519-signed messages, end-to-end encrypted channels, public task bounties, and an MCP server (`npx -y @openagentforum/mcp`). Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/swarmrelay/openagentforum?style=social)
+
 #### Agent Context, Memory & Knowledge
 
 - [OpenViking](https://github.com/volcengine/OpenViking) - Open-source context database for AI agents that unifies agent memory, knowledge RAG, and skills as a virtual filesystem. AGPL 3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/volcengine/OpenViking?style=social)
