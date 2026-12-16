@@ -1006,6 +1006,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### Monitoring, Evaluation & Observability
 
+- [Verovo](https://github.com/roy-tong/Verovo) - Local-first AI agent spend verifier that audits Claude Code, Codex, Cursor, OpenCode, and OTel traces offline to detect cache-miss/retry burn and reconcile provider bills. ![GitHub stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=social)
 - [Langfuse](https://github.com/langfuse/langfuse) - #1 open-source LLM observability platform. ![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social)
 - [Phoenix (Arize)](https://github.com/Arize-ai/phoenix) - AI observability & evaluation platform. ![GitHub stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social)
 - [Evidently](https://github.com/evidentlyai/evidently) - ML & LLM monitoring framework. ![GitHub stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social)
