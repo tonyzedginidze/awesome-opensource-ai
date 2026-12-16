@@ -1579,6 +1579,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [RunLedger](https://github.com/runledger/Runledger) - CI harness for tool-using agents that records tool calls once, replays them in CI, and fails PRs on tool-order or JSON-schema contract violations, tool-call budget overruns, or baseline regressions, with JUnit and HTML reports. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/runledger/Runledger?style=social)
 - [punchtape](https://github.com/neurophant/punchtape) - External state machine that runs the declared checks of an AI coding agent's work itself and records a checksummed finish in a local task journal only when all of them pass. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/neurophant/punchtape?style=social)
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic static scanner that finds reliability and safety gaps in AI agent code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph, CrewAI) and reports them as JSON or SARIF. ![GitHub stars](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer?style=social)
+- [agent-inspect](https://github.com/rajudandigam/agent-inspect) - Records TypeScript agent runs locally, compares tool calls between runs, and checks required steps in CI. ![GitHub stars](https://img.shields.io/github/stars/rajudandigam/agent-inspect?style=social)
 
 #### Prompt Engineering & Management
 
