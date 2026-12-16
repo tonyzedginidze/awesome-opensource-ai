@@ -1191,6 +1191,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [PyMC](https://github.com/pymc-devs/pymc) - Modern, comprehensive probabilistic programming framework in Python. Bayesian modeling with advanced MCMC sampling, variational inference, and seamless integration with ArviZ for visualization. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/pymc-devs/pymc?style=social)
 - [ArviZ](https://github.com/arviz-devs/arviz) - Exploratory analysis of Bayesian models with Python. Comprehensive visualization and diagnostics for probabilistic models, supporting PyMC, Pyro, Stan, and other PPLs. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/arviz-devs/arviz?style=social)
 - [Stanza](https://github.com/stanfordnlp/stanza) - Stanford NLP Python library for 100+ human languages. State-of-the-art neural pipelines for tokenization, NER, parsing, and sentiment analysis with pre-trained models. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/stanfordnlp/stanza?style=social)
+- [dstz](https://github.com/ztxtech/dstz) - Python library for Dempster-Shafer evidence theory, belief functions, random permutation and graph sets, and evidential deep learning. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ztxtech/dstz?style=social)
 
 #### Medical Imaging & Healthcare AI
 
