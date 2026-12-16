@@ -1579,6 +1579,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [punchtape](https://github.com/neurophant/punchtape) - External state machine that runs the declared checks of an AI coding agent's work itself and records a checksummed finish in a local task journal only when all of them pass. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/neurophant/punchtape?style=social)
 - [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic static scanner that finds reliability and safety gaps in AI agent code (Claude Agent SDK, OpenAI Agents SDK, Google ADK, MCP, LangGraph, CrewAI) and reports them as JSON or SARIF. ![GitHub stars](https://img.shields.io/github/stars/trustabl/agent-reliability-analyzer?style=social)
 - [agent-inspect](https://github.com/rajudandigam/agent-inspect) - Records TypeScript agent runs locally, compares tool calls between runs, and checks required steps in CI. ![GitHub stars](https://img.shields.io/github/stars/rajudandigam/agent-inspect?style=social)
+- [agentest](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic pytest plugin that checks what an AI agent actually did from its recorded trace, with no LLM judge. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/srpadmanabhuni/agentest?style=social)
 
 #### Prompt Engineering & Management
 
