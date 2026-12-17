@@ -1006,7 +1006,6 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### Monitoring, Evaluation & Observability
 
-- [Verovo](https://github.com/roy-tong/Verovo) - Local-first AI agent spend verifier that audits Claude Code, Codex, Cursor, OpenCode, and OTel traces offline to detect cache-miss/retry burn and reconcile provider bills. ![GitHub stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=social)
 - [Langfuse](https://github.com/langfuse/langfuse) - #1 open-source LLM observability platform. ![GitHub stars](https://img.shields.io/github/stars/langfuse/langfuse?style=social)
 - [Phoenix (Arize)](https://github.com/Arize-ai/phoenix) - AI observability & evaluation platform. ![GitHub stars](https://img.shields.io/github/stars/Arize-ai/phoenix?style=social)
 - [Evidently](https://github.com/evidentlyai/evidently) - ML & LLM monitoring framework. ![GitHub stars](https://img.shields.io/github/stars/evidentlyai/evidently?style=social)
@@ -1035,6 +1034,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [reinwatch](https://github.com/sofumel/reinwatch) - Claude Code plugin that shows per-agent token counts and active time for subagents, warns about runaway or stuck runs, and stops a single agent inside a workflow. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/sofumel/reinwatch?style=social)
 - [Cognipeer Console](https://github.com/Cognipeer/console) - Self-hosted multi-tenant AI gateway and control plane with OpenAI-compatible routing, fallback chains, Cedar policy authorization, OTLP agent tracing, guardrails, red-teaming, an MCP hub, and RAG. AGPL-3.0 licensed (Community Edition; commercial Enterprise Edition available separately). ![GitHub stars](https://img.shields.io/github/stars/Cognipeer/console?style=social)
 - [Kaeso](https://github.com/logicplanes/kaeso) - Self-hosted AI gateway in Rust with OpenAI-, Anthropic-, and Gemini-compatible APIs, SSO, hard spend budgets, fallbacks, an MCP portal, and live request logs, with no paid edition. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/logicplanes/kaeso?style=social)
+- [Verovo](https://github.com/roy-tong/Verovo) - Local-first AI agent spend verifier that audits Claude Code, Codex, Cursor, OpenCode, and OTel traces offline to detect cache-miss/retry burn and reconcile provider bills. ![GitHub stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=social)
 
 #### Guardrails & Safety Tools
 
