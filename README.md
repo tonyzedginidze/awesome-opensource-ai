@@ -409,6 +409,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Ailoy](https://github.com/brekkylab/ailoy) - Agent SDK for Python, Node.js and Rust that runs each agent's commands and file tools inside its own Linux microVM, with optional host GPU access through Vulkan. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/brekkylab/ailoy?style=social)
 - [Extremely Autonomous Agents](https://github.com/maxkxd/extremely-autonomous-agents) - Self-hosted AI agent platform with scheduled agents, tools and human approval. ![GitHub stars](https://img.shields.io/github/stars/maxkxd/extremely-autonomous-agents?style=social)
 - [Praxi-Bot](https://github.com/emreocell/Praxi-Bot) - Local-first, open-source AI agent platform built with Rust and Tauri, with desktop automation, multi-agent workflows and permission controls; works with local or cloud LLMs. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/emreocell/Praxi-Bot?style=social)
+- [harness9](https://github.com/ZhangShenao/harness9) - Embeddable Go SDK for a tool-calling agent loop with streaming events, context cancellation, and concurrent tool execution, also shipped as an HTTP/SSE server and a macOS desktop app. ![GitHub stars](https://img.shields.io/github/stars/ZhangShenao/harness9?style=social)
 
 #### Multi-Agent Orchestration
 
