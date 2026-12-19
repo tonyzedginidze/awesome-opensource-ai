@@ -1650,6 +1650,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Best of Open-Source AI](https://github.com/archestack/best-of-ai) - Ranked list of open-source AI apps, agents, model servers and infrastructure tools, each scored from public GitHub data with written strengths and weaknesses and refreshed twice a day. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/archestack/best-of-ai?style=social)
 - [Awesome AI Agents](https://github.com/ianwieds/awesome-ai-agents) - Curated list of AI agent frameworks, coding agents, browser agents, tools, platforms and research. ![GitHub stars](https://img.shields.io/github/stars/ianwieds/awesome-ai-agents?style=social)
 - [Free LLM API Hub](https://github.com/pacocartones/free-llm-api-hub) - Continuously verified dataset of free-tier and trial-credit LLM API offers from 60+ providers, each entry dated and sourced, with a no-auth JSON API, CSV and llms.txt. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pacocartones/free-llm-api-hub?style=social)
+- [Awesome AI Papers](https://github.com/zhaoyang97/awesome-papers) - Bilingual (English and Chinese) deep-reading notes for 131 landmark AI papers across five eras (1958-2026), covering historical context, method breakdowns, failed baselines, idea lineage, and modern perspectives. CC BY-NC 4.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/zhaoyang97/awesome-papers?style=social)
 
 ---
 
