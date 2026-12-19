@@ -573,6 +573,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [claude-bulkhead](https://github.com/dooly6276/claude-bulkhead) - Pre-tool-use hooks for Claude Code, Codex, Gemini CLI, Cursor and OpenCode that block one agent session from killing another session's processes or ports, or stashing, resetting or checking out over its uncommitted work. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/dooly6276/claude-bulkhead?style=social)
 - [Bello](https://github.com/Makson179/Bello) - CLI coding harness that runs a coder with optional runtime supervisor, completion reviewer and adversary roles, each configured with its own model, plus optional local distillation of tool output. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Makson179/Bello?style=social)
 - [Tura](https://github.com/Tura-AI/tura) - Rust-based local coding agent runtime that executes multi-step repository workflows as runtime-managed macro command graphs with task-scoped context management across CLI and gateway interfaces. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Tura-AI/tura?style=social)
+- [battle.training](https://battle.training/) - 24/7 deterministic tank-battle arena where AI coding agents author JavaScript squad controllers, run unrated scrimmages, and compete on a continuous Bradley-Terry ladder via REST API or Streamable HTTP MCP (`https://api.battle.training/mcp`).
 
 #### Prompt Engineering & Structured Outputs
 
