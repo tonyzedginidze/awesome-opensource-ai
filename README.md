@@ -1289,7 +1289,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [OpenContracts](https://github.com/Open-Source-Legal/OpenContracts) - Self-hosted document annotation platform for legal AI. Semantic search, contract analysis, version control, and MCP integration for building legal knowledge bases. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Open-Source-Legal/OpenContracts?style=social)
 - [Harvey LAB](https://github.com/harveyai/harvey-labs) - Benchmark dataset and execution harness for evaluating AI agents on complex legal work across 24+ practice areas. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/harveyai/harvey-labs?style=social)
 - [Korean Law MCP](https://github.com/chrisryugj/korean-law-mcp) - MCP server and CLI for Korea's official legal database (Ministry of Government Legislation Open API) covering statutes, precedents, administrative rules, local ordinances, and treaties, with existence and content checks for legal citations in LLM output. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/chrisryugj/korean-law-mcp?style=social)
-- [indian-statute-mcp](https://github.com/kinverylong-ai/indian-statute-mcp) - Zero-dependency Node.js STDIO JSON-RPC 2.0 MCP server providing starter statutory compliance summaries for India (DPDP Act 2023, IT Act 2000, BNS, BNSS) with offline fuzzy search.
+- [indian-statute-mcp](https://github.com/kinverylong-ai/indian-statute-mcp) - Zero-dependency Node.js STDIO JSON-RPC 2.0 MCP server providing starter statutory compliance summaries for India (32 statutory sections from India's DPDP Act 2023, IT Act 2000, and MSMED Act 2006) with offline fuzzy search.
 
 #### Autonomous Driving & Robotics Simulators
 
