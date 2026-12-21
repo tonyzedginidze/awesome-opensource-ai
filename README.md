@@ -655,6 +655,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 ---
 - [Xenon](https://github.com/xianyu-sheng/Xenon) - Verifiable terminal coding agent combining an append-only evidence hash chain, a single deterministic verification gate, and a manual-verification checklist for what it could not check (multi-provider, MCP-ready, MIT). ![GitHub stars](https://img.shields.io/github/stars/xianyu-sheng/Xenon?style=social)
+- [Lobu](https://github.com/lobu-ai/lobu) - Apache-2.0 context layer and ontology for AI agents that defines entities, relationships, segments, and metrics once so every agent reads them the same way, with shared permission-aware memory, live tools, and durable Automations; corrections preserve history. ![GitHub stars](https://img.shields.io/github/stars/lobu-ai/lobu?style=social)
 
 
 ## 5. Retrieval-Augmented Generation (RAG) & Knowledge
