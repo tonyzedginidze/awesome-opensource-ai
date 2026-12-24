@@ -484,6 +484,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Thoth](https://github.com/SeeleAI/Thoth) - Coordinates research runs across coding agents with locked work items, experiment records and a local dashboard. ![GitHub stars](https://img.shields.io/github/stars/SeeleAI/Thoth?style=social)
 - [QM](https://github.com/yc-software/qm) - Self-hostable multiplayer agent harness for running always-on AI agents for engineering teams across Slack and the web. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/yc-software/qm?style=social)
 - [PaperOrchestra](https://github.com/google-research/paper-orchestra) - Multi-agent framework from Google Research for automated scientific research paper drafting and iterative revision. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google-research/paper-orchestra?style=social)
+- [Mainplane](https://github.com/mainplane-ai/mainplane) - Open source agent harness and multi-machine workspace: orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mainplane-ai/mainplane?style=social)
 
 #### Agent Protocols & Standards
 
