@@ -98,6 +98,98 @@ class ValidateAwesomeTests(unittest.TestCase):
             duplicate_problems[0].message,
         )
 
+    def test_reports_moved_or_renamed_repository(self):
+        entries, problems = self.parse_entries(
+            [
+                "## Section",
+                "- [Project](https://github.com/old-org/old-name) - Description. "
+                "![GitHub stars](https://img.shields.io/github/stars/old-org/old-name?style=social)",
+            ]
+        )
+        self.assertEqual(problems, [])
+
+        remote_problems = validate_awesome.validate_remote_requirements(
+            entries,
+            {
+                "old-org/old-name": {
+                    "nameWithOwner": "new-org/new-name",
+                    "pushedAt": "2026-12-20T00:00:00Z",
+                    "isArchived": False,
+                    "isDisabled": False,
+                }
+            },
+            require_recent_push_days=None,
+        )
+
+        self.assertEqual([p.severity for p in remote_problems], ["error"])
+        self.assertEqual(
+            remote_problems[0].message,
+            "repo `old-org/old-name` moved to `new-org/new-name` (update link and badge)",
+        )
+
+    def test_reports_moved_repository_that_duplicates_existing_entry(self):
+        entries, problems = self.parse_entries(
+            [
+                "## First",
+                "- [Old](https://github.com/old-org/tool) - Description. "
+                "![GitHub stars](https://img.shields.io/github/stars/old-org/tool?style=social)",
+                "## Second",
+                "- [New](https://github.com/new-org/tool) - Description. "
+                "![GitHub stars](https://img.shields.io/github/stars/new-org/tool?style=social)",
+            ]
+        )
+        self.assertEqual(problems, [])
+
+        remote_problems = validate_awesome.validate_remote_requirements(
+            entries,
+            {
+                "old-org/tool": {
+                    "nameWithOwner": "new-org/tool",
+                    "pushedAt": "2026-12-20T00:00:00Z",
+                    "isArchived": False,
+                    "isDisabled": False,
+                },
+                "new-org/tool": {
+                    "nameWithOwner": "new-org/tool",
+                    "pushedAt": "2026-12-20T00:00:00Z",
+                    "isArchived": False,
+                    "isDisabled": False,
+                },
+            },
+            require_recent_push_days=None,
+        )
+
+        self.assertEqual([p.severity for p in remote_problems], ["error"])
+        self.assertIn(
+            "repo `old-org/tool` moved to `new-org/tool`, which is already listed",
+            remote_problems[0].message,
+        )
+
+    def test_ignores_case_only_name_with_owner_difference(self):
+        entries, problems = self.parse_entries(
+            [
+                "## Section",
+                "- [USearch](https://github.com/unum-cloud/usearch) - Description. "
+                "![GitHub stars](https://img.shields.io/github/stars/unum-cloud/usearch?style=social)",
+            ]
+        )
+        self.assertEqual(problems, [])
+
+        remote_problems = validate_awesome.validate_remote_requirements(
+            entries,
+            {
+                "unum-cloud/usearch": {
+                    "nameWithOwner": "unum-cloud/USearch",
+                    "pushedAt": "2026-12-20T00:00:00Z",
+                    "isArchived": False,
+                    "isDisabled": False,
+                }
+            },
+            require_recent_push_days=None,
+        )
+
+        self.assertEqual(remote_problems, [])
+
 
 if __name__ == "__main__":
     unittest.main()

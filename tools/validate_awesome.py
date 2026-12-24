@@ -440,6 +440,34 @@ def validate_remote_requirements(
             )
             continue
 
+        canonical = info.get("nameWithOwner")
+        if canonical and canonical.lower() != repo_name:
+            canonical_lower = canonical.lower()
+            duplicate_entries = entry_by_repo.get(canonical_lower, [])
+            if duplicate_entries:
+                dup_refs = ", ".join(
+                    f"{entry.file.name}:{entry.line_number} "
+                    f"({entry.section or '(unknown section)'})"
+                    for entry in duplicate_entries
+                )
+                problems.append(
+                    Problem(
+                        "error",
+                        first_entry.file.name,
+                        first_entry.line_number,
+                        f"repo `{repo_name}` moved to `{canonical}`, which is already listed ({dup_refs})",
+                    )
+                )
+            else:
+                problems.append(
+                    Problem(
+                        "error",
+                        first_entry.file.name,
+                        first_entry.line_number,
+                        f"repo `{repo_name}` moved to `{canonical}` (update link and badge)",
+                    )
+                )
+
         pushed_at = info.get("pushedAt")
         is_archived = bool(info.get("isArchived"))
         is_disabled = bool(info.get("isDisabled"))
