@@ -804,6 +804,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Spider](https://github.com/spider-rs/spider) - Concurrent web crawler and scraper in Rust that streams pages as they arrive, launches headless Chrome only on pages that need JavaScript, and exports pages as Markdown or JSON for RAG pipelines. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/spider-rs/spider?style=social)
 - [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) - Official MCP server exposing Firecrawl web search, scraping, crawling, site mapping, document parsing, and browser interaction to MCP clients over stdio or Streamable HTTP, with support for self-hosted Firecrawl instances via FIRECRAWL_API_URL. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/firecrawl/firecrawl-mcp-server?style=social)
 - [Moli](https://github.com/lexmount/moli) - Lightweight headless browser written in Rust built for AI agent web automation and page extraction. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/lexmount/moli?style=social)
+- [TinyFish](https://github.com/tinyfish-io/tinyfish-web-agent-integrations) - Integrations, plugins, and agent skills that connect AI agents and frameworks to TinyFish web search, page fetch, and browser automation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/tinyfish-io/tinyfish-web-agent-integrations?style=social)
 
 #### Document Conversion & Preprocessing
 
