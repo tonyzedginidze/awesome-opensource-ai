@@ -1077,6 +1077,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Verovo](https://github.com/roy-tong/Verovo) - Local-first AI agent spend verifier that audits Claude Code, Codex, Cursor, OpenCode, and OTel traces offline to detect cache-miss/retry burn and reconcile provider bills. ![GitHub stars](https://img.shields.io/github/stars/roy-tong/Verovo?style=social)
 - [gputaskman](https://github.com/shanselman/gputaskman) - Cross-platform GPU task manager showing per-process VRAM, utilization, and local LLM KV-cache metrics across NVIDIA, AMD, and Intel GPUs. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/shanselman/gputaskman?style=social)
 - [Token Monitor](https://github.com/Javis603/token-monitor) - Local-first desktop app with multi-device sync for tracking token usage, costs, rate limits, and sessions across 59+ AI coding tools. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Javis603/token-monitor?style=social)
+- [traceroot](https://github.com/traceroot-ai/traceroot) - Self-hostable platform that traces AI agent runs, flags failed production runs with detectors, groups them into signals with suggested fixes, and checks changes with offline evals on datasets. Apache 2.0 licensed, except directories named `ee`. ![GitHub stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
 
 #### Guardrails & Safety Tools
 
