@@ -492,6 +492,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [QM](https://github.com/yc-software/qm) - Self-hostable multiplayer agent harness for running always-on AI agents for engineering teams across Slack and the web. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/yc-software/qm?style=social)
 - [PaperOrchestra](https://github.com/google-research/paper-orchestra) - Multi-agent framework from Google Research for automated scientific research paper drafting and iterative revision. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/google-research/paper-orchestra?style=social)
 - [Mainplane](https://github.com/mainplane-ai/mainplane) - Open source agent harness and multi-machine workspace: orchestrate bots with your own subscriptions, run them on your own machines, and access them on your desktop and mobile devices. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mainplane-ai/mainplane?style=social)
+- [Codex on Crack](https://github.com/ethanplusai/codex-on-crack) - Coordinates Codex and Claude Code sessions across projects with a panel for tracking activity and replies. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ethanplusai/codex-on-crack?style=social)
 
 #### Agent Protocols & Standards
 
@@ -508,6 +509,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [mcpo](https://github.com/open-webui/mcpo) - Proxy server that exposes stdio and remote MCP tool servers as standard OpenAPI HTTP endpoints. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/open-webui/mcpo?style=social)
 - [Mudroom](https://github.com/Kernel-Hunter/mudroom) - Runs coding agents on a clone of a project, in a local VM on Apple silicon Macs or in Docker or Podman containers elsewhere, so their changes can be reviewed before they are applied. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Kernel-Hunter/mudroom?style=social)
 - [MCP Swift SDK](https://github.com/modelcontextprotocol/swift-sdk) - Swift SDK for building Model Context Protocol clients and servers. MIT and Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/modelcontextprotocol/swift-sdk?style=social)
+- [MCP Ruby SDK](https://github.com/modelcontextprotocol/ruby-sdk) - Ruby SDK for building Model Context Protocol clients and servers. MIT and Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/modelcontextprotocol/ruby-sdk?style=social)
 
 #### Agent Context, Memory & Knowledge
 
@@ -846,6 +848,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [OpenPixels](https://gitlab.com/openpixelsapp/OpenPixels) - Browser-based photo upscaler and restorer: Real-ESRGAN upscaling up to 8x, GFPGAN face restoration, DDColor colorization and U2-Netp background removal run on-device through onnxruntime-web with a Rust/WebAssembly core, so photos are never uploaded. Works offline as a PWA and also ships as a browser extension and Mac/Windows/Android apps. MIT or Apache-2.0 licensed.
 - [Free AI Video Upscaler](https://github.com/sb2702/free-ai-video-upscaler) - Browser-based AI video upscaler that runs on the user's own GPU via WebGPU, so videos are never uploaded. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/sb2702/free-ai-video-upscaler?style=social)
 - [Forge Neo Remi](https://github.com/beautifulrem/forge-neo-remi) - Gradio-free React image generation workbench built on Forge Neo with a persistent job queue and broad diffusion model support. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/beautifulrem/forge-neo-remi?style=social)
+- [Spiffy Asset Studio](https://github.com/JaySpiffy/GameAssetStudio) - Local AI studio for generating and animating 2D game assets with Godot and Unity export. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/JaySpiffy/GameAssetStudio?style=social)
 
 #### Face Swap & Deepfake
 
@@ -1451,6 +1454,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [OpenWhispr](https://github.com/OpenWhispr/openwhispr) - Cross-platform voice-to-text dictation desktop app supporting local Parakeet and Whisper models alongside BYOK cloud providers. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/OpenWhispr/openwhispr?style=social)
 - [LearnHarness](https://github.com/amosblomqvist/learnharness) - Learning assistant that uses agents to plan lessons, adapt practice, and maintain a local knowledge graph. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/amosblomqvist/learnharness?style=social)
 - [Koharu](https://github.com/koharu-rs/koharu) - Manga translation application combining detection, OCR, inpainting, and language models. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/koharu-rs/koharu?style=social)
+- [Buddy](https://github.com/ghorbelhamdi/buddy-android) - Android app that runs AI agents with phone interaction tools through a local MCP server. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ghorbelhamdi/buddy-android?style=social)
 
 #### Agent & Voice Infrastructure
 
@@ -1558,6 +1562,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [motion-skills](https://github.com/iart-ai/motion-skills) - Coding-agent skill packs and local preview studio (`npx iart-motion`) that help Claude Code, Codex, Cursor, and similar agents write, render, and verify programmatic motion graphics, data animations, and explainer videos with Remotion, GSAP, and code-drawn canvas animation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/iart-ai/motion-skills?style=social)
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Rust desktop, web and mobile workspace for OpenCode with multi-project sessions, Git worktrees, scheduled missions and remote access. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/NeuralNomadsAI/CodeNomad?style=social)
 - [suzhe-ui](https://github.com/suzhe-ai/suzhe-ui) - Restrained dual-register web UI design skill for Claude Code and AI coding agents: one signature visual per page, tight layout hierarchy, and device-tiered motion degradation rules without visual clutter. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/suzhe-ai/suzhe-ui?style=social)
+- [dsh Browser Control](https://github.com/omdsh-dev/dsh-browser) - Browser extension and bridge that let DeepSeek Harness read and operate browser tabs. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/omdsh-dev/dsh-browser?style=social)
 
 #### UI Components & Chat Libraries
 
