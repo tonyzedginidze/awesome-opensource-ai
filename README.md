@@ -724,6 +724,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Vearch](https://github.com/vearch/vearch) - Cloud-native distributed vector database for AI-native applications. Efficient similarity search of embedding vectors with horizontal scaling and real-time indexing. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vearch/vearch?style=social)
 - [JVector (DataStax)](https://github.com/datastax/jvector) - The most advanced embedded vector search engine for Java. DiskANN-based algorithm for billion-scale vector search with efficient memory mapping. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/datastax/jvector?style=social)
 - [VectorDBBench (Zilliz)](https://github.com/zilliztech/VectorDBBench) - Industry-standard benchmark suite for vector databases. Test and compare performance of Milvus, Zilliz Cloud, and other vector DBs with your own datasets. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/zilliztech/VectorDBBench?style=social)
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) that checks `robots.txt` across 16 AI crawlers, `llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key.
 
 #### Embedding Models
 
