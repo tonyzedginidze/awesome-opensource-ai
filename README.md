@@ -1402,6 +1402,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Alook](https://github.com/alookai/alook) - Local-first group chat where people and local coding agents collaborate in shared rooms. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/alookai/alook?style=social)
 - [dashAI](https://github.com/DashAISoftware/dashAI) - Graphical platform for training, evaluating, comparing and explaining machine learning models on tabular, text, image and time series data, with local LLM chat, RAG over uploaded documents, image generation and plugins that add models and components. ![GitHub stars](https://img.shields.io/github/stars/DashAISoftware/dashAI?style=social)
 - [OpenBot](https://github.com/CopilotKit/OpenBot) - Self-hostable workspace for AI coworkers that each get their own computer and browser, with model choice, MCP tools, approvals, and agents from other frameworks connected over AG-UI. ![GitHub stars](https://img.shields.io/github/stars/CopilotKit/OpenBot?style=social)
+- [DooTask](https://github.com/kuaifan/dootask) - Self-hosted team workspace (Docker Compose) combining Kanban/Gantt tasks, encrypted chat, collaborative docs, mind maps, and permission-isolated AI employees that inherit the requester's data permissions, with scheduled routines, inline document diff review, and MCP app calling via personal access tokens. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/kuaifan/dootask?style=social)
 
 #### Desktop & Mobile AI Apps
 
