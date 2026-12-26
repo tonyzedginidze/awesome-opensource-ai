@@ -1621,6 +1621,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents, with agent notifications on desktop and phone, voice replies, screenshot paste over SSH, multi-host support, ports, files, and Git. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/gal064/muxflow?style=social)
 - [CLI Printing Press](https://github.com/mvanhorn/cli-printing-press) - Generates agent-first Go CLIs, Claude Code/Codex skills, and MCP servers from API documentation, OpenAPI specs, or captured web traffic, with local SQLite sync and offline search. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mvanhorn/cli-printing-press?style=social)
 - [skills](https://github.com/vercel-labs/skills) - Open-source CLI (`npx skills`) for discovering, installing, and managing reusable agent skills across coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/vercel-labs/skills?style=social)
+- [anotifier](https://github.com/DevinoSolutions/anotifier-for-claude-codex-cursor) - Zero-dependency Node.js CLI that sends desktop toasts, ntfy phone push and webhook notifications when Claude Code, Codex CLI, Cursor or Gemini CLI finishes a task, and when Claude Code, Codex CLI or Gemini CLI needs input. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/DevinoSolutions/anotifier-for-claude-codex-cursor?style=social)
 
 #### SDKs & API Development Tools
 
