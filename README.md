@@ -878,6 +878,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [MagoStudio](https://github.com/MagoStudio/MagoStudio) - Desktop AI video studio for script-to-video production with storyboards and consistent scenes, or footage transformation, using local GPU rendering. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/MagoStudio/MagoStudio?style=social)
 - [rea-video](https://github.com/JuneYaooo/rea-video) - Video analysis tool for breaking down shots and producing structured VIDEO.md reports for AI agents. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/JuneYaooo/rea-video?style=social)
 - [Every frame is code](https://github.com/kiselas/every-frame-is-code) - Agent skill and render tools with which coding agents draw films, explainers and vertical shorts in HTML/JS and export them to MP4 frame by frame, with optional voice-over and local music generation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/kiselas/every-frame-is-code?style=social)
+- [ViralMint](https://github.com/openclaw-easy/ViralMint) - Desktop app that cuts long videos into captioned shorts with local faster-whisper transcription, builds narrated videos from a script, and exposes its tools to coding agents over MCP. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=social)
 
 #### Audio / Music / Voice Generation
 
