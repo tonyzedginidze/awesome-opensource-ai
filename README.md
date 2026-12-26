@@ -812,6 +812,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) - Large-scale OCR suite with detection, recognition, and layout analysis, used widely for document digitization and downstream RAG pipelines. ![GitHub stars](https://img.shields.io/github/stars/PaddlePaddle/PaddleOCR?style=social)
 - [DocETL (UC Berkeley)](https://github.com/ucbepic/docetl) - Agentic LLM-powered data processing and ETL system for complex document processing. Query rewriting and evaluation for unstructured data analysis with 80% higher accuracy than baselines. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ucbepic/docetl?style=social)
 - [kordoc](https://github.com/chrisryugj/kordoc) - TypeScript library, CLI, and MCP server that converts Korean documents (HWP 3.x/5.x, HWPX, HWPML) as well as PDF, DOCX, XLSX, PPTX, and images to Markdown and structured data. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/chrisryugj/kordoc?style=social)
+- [CleanTranscript Toolkit](https://github.com/zhaolinnan12/youtube-transcript-toolkit) - MIT-licensed CLI (npm/PyPI) and stateless Remote MCP server (`https://cleantranscript.com/mcp`) for extracting timestamp-free YouTube transcripts into TXT, SRT, WebVTT, and Obsidian Markdown.
 
 #### LLM Application Frameworks
 
