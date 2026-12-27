@@ -1387,6 +1387,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Notchi](https://github.com/cyrus-cai/notchi) - Mac menu-bar AI assistant with chat, web search, reminders and local conversation history, using a chosen model provider. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/cyrus-cai/notchi?style=social)
 - [Nod](https://github.com/n8n-io/nod) - Open-source local personal AI agent from n8n with its own computer environment, tool access, and human-in-the-loop approval before acting. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/n8n-io/nod?style=social)
 - [Open Skydive](https://github.com/Anil-matcha/open-skydive) - Voice and screen agent that controls desktop input using local or hosted models. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Anil-matcha/open-skydive?style=social)
+- [Pippa](https://github.com/tschnorpfeil/pippa) - Free, MIT-licensed native SwiftUI local AI agent for Apple silicon Macs (oMLX + Pi) that organizes files, triages Apple Mail, manages Calendar/Reminders, browses websites visibly, and fills forms via Touch ID Vault with one-click Undo and no Full Disk Access. ![GitHub stars](https://img.shields.io/github/stars/tschnorpfeil/pippa?style=social)
+
 
 #### Full Self-hosted AI Platforms
 
