@@ -91,6 +91,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [ONNX](https://github.com/onnx/onnx) - Open standard for machine learning interoperability. Open Neural Network Exchange provides an open ecosystem that empowers AI developers to choose the right tools as their project evolves. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/onnx/onnx?style=social)
 - [IREE](https://github.com/iree-org/iree) - Retargetable MLIR-based machine learning compiler and runtime toolkit. Lowers ML models to unified IR that scales from datacenter to mobile and edge deployments. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/iree-org/iree?style=social)
 - [Modular Platform](https://github.com/modular/modular) - Open-source AI compute and programming platform built around the MAX Engine and Mojo programming language. ![GitHub stars](https://img.shields.io/github/stars/modular/modular?style=social)
+- [NVIDIA Warp](https://github.com/NVIDIA/warp) - Python framework for differentiable CPU and GPU kernels used in simulation, robotics, and machine learning. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/warp?style=social)
 
 #### Rust ML Frameworks
 
@@ -685,7 +686,7 @@ Good entries should have a clear reason to exist. They should help people build,
 ---
 - [Xenon](https://github.com/xianyu-sheng/Xenon) - Verifiable terminal coding agent combining an append-only evidence hash chain, a single deterministic verification gate, and a manual-verification checklist for what it could not check (multi-provider, MCP-ready, MIT). ![GitHub stars](https://img.shields.io/github/stars/xianyu-sheng/Xenon?style=social)
 - [Agent Beacon](https://github.com/Asymptote-Labs/agent-beacon) - Cross-harness memory layer written in Go that persists and refines context across AI coding agents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Asymptote-Labs/agent-beacon?style=social)
-
+- [funes](https://github.com/huggingface/funes) - Indexes coding agent sessions for searchable memory and sharing through Hugging Face datasets. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/huggingface/funes?style=social)
 
 ## 5. Retrieval-Augmented Generation (RAG) & Knowledge
 
@@ -880,7 +881,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [rea-video](https://github.com/JuneYaooo/rea-video) - Video analysis tool for breaking down shots and producing structured VIDEO.md reports for AI agents. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/JuneYaooo/rea-video?style=social)
 - [Every frame is code](https://github.com/kiselas/every-frame-is-code) - Agent skill and render tools with which coding agents draw films, explainers and vertical shorts in HTML/JS and export them to MP4 frame by frame, with optional voice-over and local music generation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/kiselas/every-frame-is-code?style=social)
 - [ViralMint](https://github.com/openclaw-easy/ViralMint) - Desktop app that cuts long videos into captioned shorts with local faster-whisper transcription, builds narrated videos from a script, and exposes its tools to coding agents over MCP. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=social)
-- [Phosphene](https://github.com/mrbizarro/Phosphene) - Native Apple Silicon macOS desktop studio for offline LTX-2.5 video with synchronized audio, non-destructive multi-layer photo editing, 24-language speech, and music on Apple MLX starting at 8 GB unified memory, with a built-in 10-tool MCP server and Homebrew cask. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mrbizarro/Phosphene?style=social)
+- [OpenCaptions](https://github.com/leogaudin/opencaptions) - Self-hosted editor, command line and MCP server that add word-timed animated captions to videos, transcribing locally with Whisper or Parakeet. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/leogaudin/opencaptions?style=social)
+- [Phosphene](https://github.com/mrbizarro/Phosphene) - Apple Silicon desktop studio for local AI video with synchronized audio, image editing, speech and music, with an MCP server. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mrbizarro/Phosphene?style=social)
 
 #### Audio / Music / Voice Generation
 
@@ -941,6 +943,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [FluxGym](https://github.com/cocktailpeanut/fluxgym) - Dead simple FLUX LoRA training UI with LOW VRAM support (12GB/16GB/20GB). WebUI forked from AI-Toolkit with backend powered by Kohya Scripts. Combines simplicity of Gradio interface with flexibility of Kohya's powerful training scripts. GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/cocktailpeanut/fluxgym?style=social)
 - [MiniMind](https://github.com/jingyaogong/minimind) - Train a 64M-parameter LLM from scratch in just 2 hours for $3. Complete from-scratch implementation covering MoE, data cleaning, pretraining, SFT, LoRA, RLHF (DPO/PPO/GRPO), tool use, and model distillation. All core algorithms implemented in pure PyTorch without high-level abstractions. Educational framework for understanding LLM internals. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/jingyaogong/minimind?style=social)
 - [Soup](https://github.com/MakazhanAlpamys/Soup) - One-config CLI for LLM post-training: SFT, DPO, GRPO, KTO, ORPO, plus eval gating and export. Layer streaming trains an 8B model on a 4 GB laptop GPU by streaming the frozen base from host RAM one decoder layer at a time. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/MakazhanAlpamys/Soup?style=social)
+- [Agent Lightning](https://github.com/microsoft/agent-lightning) - Reinforcement learning framework for training AI agents using their existing harnesses and tools. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/microsoft/agent-lightning?style=social)
 
 #### LoRA / PEFT Tools
 
@@ -1413,6 +1416,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Alook](https://github.com/alookai/alook) - Local-first group chat where people and local coding agents collaborate in shared rooms. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/alookai/alook?style=social)
 - [dashAI](https://github.com/DashAISoftware/dashAI) - Graphical platform for training, evaluating, comparing and explaining machine learning models on tabular, text, image and time series data, with local LLM chat, RAG over uploaded documents, image generation and plugins that add models and components. ![GitHub stars](https://img.shields.io/github/stars/DashAISoftware/dashAI?style=social)
 - [OpenBot](https://github.com/CopilotKit/OpenBot) - Self-hostable workspace for AI coworkers that each get their own computer and browser, with model choice, MCP tools, approvals, and agents from other frameworks connected over AG-UI. ![GitHub stars](https://img.shields.io/github/stars/CopilotKit/OpenBot?style=social)
+- [Ekko Studio](https://github.com/EKKOLearnAI/ekko-studio) - Local-first workspace for multi-agent chat, coding, and visual workflows on desktop and the web. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/EKKOLearnAI/ekko-studio?style=social)
 
 #### Desktop & Mobile AI Apps
 
@@ -1500,6 +1504,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Vibld](https://github.com/vibld/vibld) - Open-source AI app builder that turns a plain-English description into a React, TypeScript, and Vite repo you can self-host or publish to GitHub, Cloudflare, or Docker. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vibld/vibld?style=social)
 - [Codeman](https://github.com/Ark0N/Codeman) - Self-hosted dashboard for coding-agent CLIs in persistent tmux sessions, with browser-based terminals, input alerts and optional project containers. ![GitHub stars](https://img.shields.io/github/stars/Ark0N/Codeman?style=social)
 - [Lody](https://github.com/LodyAI/Lody) - Workspace for running and sharing coding agent sessions across machines and devices. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/LodyAI/Lody?style=social)
+- [Dodaios](https://github.com/Dodaios/Dodaios) - Desktop assistant and development environment that coordinates coding agents with shared context, voice input, and code review. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Dodaios/Dodaios?style=social)
 
 #### AI Coding Assistants (open-source)
 
