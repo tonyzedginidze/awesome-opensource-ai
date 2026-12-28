@@ -1579,6 +1579,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad) - Rust desktop, web and mobile workspace for OpenCode with multi-project sessions, Git worktrees, scheduled missions and remote access. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/NeuralNomadsAI/CodeNomad?style=social)
 - [suzhe-ui](https://github.com/suzhe-ai/suzhe-ui) - Restrained dual-register web UI design skill for Claude Code and AI coding agents: one signature visual per page, tight layout hierarchy, and device-tiered motion degradation rules without visual clutter. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/suzhe-ai/suzhe-ui?style=social)
 - [dsh Browser Control](https://github.com/omdsh-dev/dsh-browser) - Browser extension and bridge that let DeepSeek Harness read and operate browser tabs. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/omdsh-dev/dsh-browser?style=social)
+- [EdgeOne Makers Skills](https://github.com/TencentEdgeOne/edgeone-makers-tools) - Official MIT-licensed agent skill whose router SKILL.md loads on-demand references for building and deploying applications on EdgeOne Makers, covering frameworks, AI agents, edge and cloud functions, KV/Blob/PostgreSQL storage, middleware, CLI and migration. ![GitHub stars](https://img.shields.io/github/stars/TencentEdgeOne/edgeone-makers-tools?style=social)
 
 #### UI Components & Chat Libraries
 
