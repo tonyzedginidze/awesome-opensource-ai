@@ -1478,6 +1478,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Buddy](https://github.com/ghorbelhamdi/buddy-android) - Android app that runs AI agents with phone interaction tools through a local MCP server. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ghorbelhamdi/buddy-android?style=social)
 - [Agent HUD](https://github.com/jazzenchen/agent-hud-open) - Workbench for monitoring coding agent sessions, usage, and permission requests across devices. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/jazzenchen/agent-hud-open?style=social)
 - [Tingo](https://github.com/tancheng33/tingo) - Desktop app for local Chinese meeting transcription, speaker diarization and timestamped minutes with Ollama on macOS and Windows. ![GitHub stars](https://img.shields.io/github/stars/tancheng33/tingo?style=social)
+- [Koru](https://github.com/koruworks/mono) - Desktop workspace for notes, docs, tasks and AI bots that run on your own Claude Code, Codex, Antigravity, Grok Build or Muse Code subscription, with approvals you set; bots run on Windows and Apple-silicon Macs. MPL-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/koruworks/mono?style=social)
 
 #### Agent & Voice Infrastructure
 
