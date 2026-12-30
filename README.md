@@ -892,6 +892,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [ViralMint](https://github.com/openclaw-easy/ViralMint) - Desktop app that cuts long videos into captioned shorts with local faster-whisper transcription, builds narrated videos from a script, and exposes its tools to coding agents over MCP. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=social)
 - [OpenCaptions](https://github.com/leogaudin/opencaptions) - Self-hosted editor, command line and MCP server that add word-timed animated captions to videos, transcribing locally with Whisper or Parakeet. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/leogaudin/opencaptions?style=social)
 - [Phosphene](https://github.com/mrbizarro/Phosphene) - Apple Silicon desktop studio for local AI video with synchronized audio, image editing, speech and music, with an MCP server. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mrbizarro/Phosphene?style=social)
+- [Claude Motion MCP](https://github.com/tengbot/claude-motion-mcp) - Zero-dependency Node.js stdio bridge and configuration kit connecting Claude Code, Claude Desktop, and Cursor to 60fps HTML/CSS/JS motion graphics storyboard, snippet, and preview keyframe MCP tools. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/tengbot/claude-motion-mcp?style=social)
 
 #### Audio / Music / Voice Generation
 
