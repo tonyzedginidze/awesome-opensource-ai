@@ -1694,6 +1694,7 @@ Good entries should have a clear reason to exist. They should help people build,
 #### Communities, Forums & Newsletters
 
 - [Hugging Face Discussions](https://discuss.huggingface.co) - Largest open AI forum.
+- [The Late Edition](https://lidnight.app/en/intel/) - Source-linked AI coding CLI, model API, rate-limit, pricing, and deprecation tracker updated every 6 hours with RSS, OPML, Markdown, and llms.txt feeds.
 
 #### Educational Resources & Courses
 
