@@ -553,6 +553,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Knolo](https://github.com/HiveForensics-AI/knolo-core) - Local-first framework for packing verifiable, digest-pinned Knowledge Images that AI agents mount and share over MCP without a vector database. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/HiveForensics-AI/knolo-core?style=social)
 - [PowerContext](https://github.com/oceanbase/powercontext) - Context and memory service for AI agents with shared scopes, source traceability, and MCP integration. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/oceanbase/powercontext?style=social)
 - [GBrain](https://github.com/garrytan/gbrain) - Shared agent memory that indexes Markdown notes for keyword and knowledge graph retrieval through a CLI and MCP. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/garrytan/gbrain?style=social)
+- [SpannerCG](https://github.com/cloudspannerecosystem/spannercg) - Indexes repositories into shared code graphs that coding agents can query. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/cloudspannerecosystem/spannercg?style=social)
 
 #### Autonomous Coding Agents
 
@@ -896,6 +897,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [ViralMint](https://github.com/openclaw-easy/ViralMint) - Desktop app that cuts long videos into captioned shorts with local faster-whisper transcription, builds narrated videos from a script, and exposes its tools to coding agents over MCP. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/openclaw-easy/ViralMint?style=social)
 - [OpenCaptions](https://github.com/leogaudin/opencaptions) - Self-hosted editor, command line and MCP server that add word-timed animated captions to videos, transcribing locally with Whisper or Parakeet. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/leogaudin/opencaptions?style=social)
 - [Phosphene](https://github.com/mrbizarro/Phosphene) - Apple Silicon desktop studio for local AI video with synchronized audio, image editing, speech and music, with an MCP server. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mrbizarro/Phosphene?style=social)
+- [OpenMotion](https://github.com/nexu-io/openmotion) - Agent-assisted motion graphics studio for creating and editing videos. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/nexu-io/openmotion?style=social)
+- [Code2Video](https://github.com/showlab/Code2Video) - Agent framework that generates educational videos by writing animation code. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/showlab/Code2Video?style=social)
 
 #### Audio / Music / Voice Generation
 
@@ -1485,6 +1488,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Agent HUD](https://github.com/jazzenchen/agent-hud-open) - Workbench for monitoring coding agent sessions, usage, and permission requests across devices. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/jazzenchen/agent-hud-open?style=social)
 - [Tingo](https://github.com/tancheng33/tingo) - Desktop app for local Chinese meeting transcription, speaker diarization and timestamped minutes with Ollama on macOS and Windows. ![GitHub stars](https://img.shields.io/github/stars/tancheng33/tingo?style=social)
 - [Koru](https://github.com/koruworks/mono) - Desktop workspace for notes, docs, tasks and AI bots that run on your own Claude Code, Codex, Antigravity, Grok Build or Muse Code subscription, with approvals you set; bots run on Windows and Apple-silicon Macs. MPL-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/koruworks/mono?style=social)
+- [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) - Cross-platform client for running and remotely accessing coding agents. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ccch1mneyyy/dsh-Go?style=social)
 - [Blorple](https://github.com/blorpleapp/blorple) - Android app that runs GGUF and LiteRT-LM models on the phone or connects to Ollama and OpenAI-compatible servers, with answers from your own documents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/blorpleapp/blorple?style=social)
 
 #### Agent & Voice Infrastructure
@@ -1525,6 +1529,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Codeman](https://github.com/Ark0N/Codeman) - Self-hosted dashboard for coding-agent CLIs in persistent tmux sessions, with browser-based terminals, input alerts and optional project containers. ![GitHub stars](https://img.shields.io/github/stars/Ark0N/Codeman?style=social)
 - [Lody](https://github.com/LodyAI/Lody) - Workspace for running and sharing coding agent sessions across machines and devices. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/LodyAI/Lody?style=social)
 - [Dodaios](https://github.com/Dodaios/Dodaios) - Desktop assistant and development environment that coordinates coding agents with shared context, voice input, and code review. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Dodaios/Dodaios?style=social)
+- [Herdr](https://github.com/herdrdev/herdr-app) - Desktop workspace for terminals and coding agents with agent status and remote sessions. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/herdrdev/herdr-app?style=social)
 
 #### AI Coding Assistants (open-source)
 
