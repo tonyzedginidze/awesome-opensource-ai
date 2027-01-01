@@ -899,6 +899,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Phosphene](https://github.com/mrbizarro/Phosphene) - Apple Silicon desktop studio for local AI video with synchronized audio, image editing, speech and music, with an MCP server. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mrbizarro/Phosphene?style=social)
 - [OpenMotion](https://github.com/nexu-io/openmotion) - Agent-assisted motion graphics studio for creating and editing videos. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/nexu-io/openmotion?style=social)
 - [Code2Video](https://github.com/showlab/Code2Video) - Agent framework that generates educational videos by writing animation code. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/showlab/Code2Video?style=social)
+- [MakersMCP](https://github.com/MakersMCP/makersmcp) - MCP server that lets agents make launch films, brand kits and screenshots from a website and add captions, fitted music, a recorded voice and sound effects to a video, all on the user's machine. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MakersMCP/makersmcp?style=social)
 
 #### Audio / Music / Voice Generation
 
