@@ -300,6 +300,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Rapid-MLX](https://github.com/raullenchai/Rapid-MLX) - MLX-based inference server for Apple Silicon with OpenAI- and Anthropic-compatible APIs, continuous batching, prompt caching, and tool-call and reasoning parsers for coding agents, plus a CLI and native macOS app. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/raullenchai/Rapid-MLX?style=social)
 - [Locals](https://github.com/Generated-Computers/Locals) - MLX inference server for running many agents at once on Apple Silicon, with Metal kernels built for small batches, tool calls constrained by a grammar on the GPU, and OpenAI-, Anthropic-, and Ollama-compatible APIs. ![GitHub stars](https://img.shields.io/github/stars/Generated-Computers/Locals?style=social)
 - [Zinc](https://github.com/zolotukhin/zinc) - Local LLM inference engine written in Zig targeting AMD GPUs and Apple Silicon. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/zolotukhin/zinc?style=social)
+- [llm-vram-calc](https://github.com/JangYS0/llm-vram-calc) - Zero-dependency CLI and ESM library for estimating LLM GPU VRAM requirements across GQA, DeepSeek 576-dim MLA latent KV cache, and hybrid linear attention, with an interactive browser calculator. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/JangYS0/llm-vram-calc?style=social)
 
 #### High-performance Serving & API Servers
 
