@@ -876,6 +876,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 #### Portrait Animation
 
+- [SenseNova-Realita](https://github.com/OpenSenseNova/SenseNova-Realita) - Streaming audio-video generation model for interactive digital humans with text and audio-driven motion control. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/OpenSenseNova/SenseNova-Realita?style=social)
 
 #### Video Generation
 
@@ -899,6 +900,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Phosphene](https://github.com/mrbizarro/Phosphene) - Apple Silicon desktop studio for local AI video with synchronized audio, image editing, speech and music, with an MCP server. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/mrbizarro/Phosphene?style=social)
 - [OpenMotion](https://github.com/nexu-io/openmotion) - Agent-assisted motion graphics studio for creating and editing videos. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/nexu-io/openmotion?style=social)
 - [Code2Video](https://github.com/showlab/Code2Video) - Agent framework that generates educational videos by writing animation code. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/showlab/Code2Video?style=social)
+- [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) - Local video editing tool for AI agents using FFmpeg, with captioning and output checks. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/kajisho5/ffmpeg-skill?style=social)
 - [MakersMCP](https://github.com/MakersMCP/makersmcp) - MCP server that lets agents make launch films, brand kits and screenshots from a website and add captions, fitted music, a recorded voice and sound effects to a video, all on the user's machine. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MakersMCP/makersmcp?style=social)
 
 #### Audio / Music / Voice Generation
@@ -1167,6 +1169,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Solo R Benchmark Harness](https://github.com/O-word/solo-r-benchmark-harness) - Harness that runs the SoloRoleplayer app headless against a local model server and scores roleplay replies for personality lock, head-hopping, repetition and hard-rule adherence. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/O-word/solo-r-benchmark-harness?style=social)
 - [lane_lint](https://github.com/O-word/lane-lint) - Dependency-free checker that flags head-hopping (writing the other character's words, actions or feelings) in roleplay text. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/O-word/lane-lint?style=social)
 - [EvalShift](https://github.com/evalshift/evalshift-cli) - Regression testing for AI agents across model changes: replays captured runs on the current and a candidate model, scores tool calls and outputs, and reports regressions with paired significance tests. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/evalshift/evalshift-cli?style=social)
+- [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Evaluates AI agent skills and plugins with quality checks, security scanning, and agent-based tests. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/NVIDIA/SkillEvaluator?style=social)
 
 #### High-quality Open Datasets & Data Tools
 
@@ -1491,6 +1494,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Koru](https://github.com/koruworks/mono) - Desktop workspace for notes, docs, tasks and AI bots that run on your own Claude Code, Codex, Antigravity, Grok Build or Muse Code subscription, with approvals you set; bots run on Windows and Apple-silicon Macs. MPL-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/koruworks/mono?style=social)
 - [DSH Go](https://github.com/ccch1mneyyy/dsh-Go) - Cross-platform client for running and remotely accessing coding agents. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ccch1mneyyy/dsh-Go?style=social)
 - [Blorple](https://github.com/blorpleapp/blorple) - Android app that runs GGUF and LiteRT-LM models on the phone or connects to Ollama and OpenAI-compatible servers, with answers from your own documents. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/blorpleapp/blorple?style=social)
+- [GenOffice](https://github.com/genspark-ai/genoffice) - Desktop office suite with an AI agent for editing documents, spreadsheets, and presentations. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/genspark-ai/genoffice?style=social)
 
 #### Agent & Voice Infrastructure
 
@@ -1500,6 +1504,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [AI Native Call Center](https://github.com/rasonyang/ai-native-callcenter) - Self-hosted API-first AI call center built on FreeSWITCH and SIP trunks with realtime voice models and live human handoff. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/rasonyang/ai-native-callcenter?style=social)
 
 - [Lusor](https://github.com/lusor-ai/lusor) - CLI and SDK for AI agents to interact with Android and iOS devices. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/lusor-ai/lusor?style=social)
+
+- [HarnessRouter](https://github.com/HarnessRouter/harnessrouter) - Self-hosted interface for running agent harnesses through a unified API with sessions and streaming. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/HarnessRouter/harnessrouter?style=social)
 
 ---
 
@@ -1535,7 +1541,6 @@ Good entries should have a clear reason to exist. They should help people build,
 #### AI Coding Assistants (open-source)
 
 - [Continue](https://github.com/continuedev/continue) - Open-source AI coding autopilot for VS Code & JetBrains. ![GitHub stars](https://img.shields.io/github/stars/continuedev/continue?style=social)
-- [Tabby](https://github.com/TabbyML/tabby) - Self-hosted AI coding assistant. ![GitHub stars](https://img.shields.io/github/stars/TabbyML/tabby?style=social)
 - [Cline](https://github.com/cline/cline) - Open-source IDE coding agent that can edit files, run commands, and use tools with user approval. ![GitHub stars](https://img.shields.io/github/stars/cline/cline?style=social)
 - [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - Lets LLMs run code locally. ![GitHub stars](https://img.shields.io/github/stars/openinterpreter/openinterpreter?style=social)
 - [Kimi Code CLI](https://github.com/MoonshotAI/kimi-code) - AI coding agent that runs in your terminal to edit code, execute shell commands, and manage Model Context Protocol (MCP) servers and skills. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/MoonshotAI/kimi-code?style=social)
